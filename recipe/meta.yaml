@@ -1,5 +1,5 @@
 {% set name = "rubin-scheduler" %}
-{% set version = "4.6.2" %}
+{% set version = "4.6.3" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 5aee3ee0224f984fa00d9fb0da5bd0829d48a0370bbe5da726b5bb57d0c92959
+  sha256: 7fd71c7a85c852d60f230a3c9381a9d99793497d6cbc0dacdd9dca31d0d35bff
 
 build:
   entry_points:
